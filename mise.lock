@@ -89,6 +89,34 @@ checksum = "sha256:de70f0a6eaf0b3b1e02f4b4fff6980ccc03631ee300ee9f5dd137fa4d3e49
 url = "https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.windows.x86_64.zip"
 url_api = "https://api.github.com/repos/tilt-dev/ctlptl/releases/assets/554108181"
 
+[[tools."github:yshavit/mdq"]]
+version = "0.10.0"
+backend = "github:yshavit/mdq"
+
+[tools."github:yshavit/mdq"."platforms.linux-x64"]
+checksum = "sha256:de00a4dcbfb4cc2f59152b52ae774702343fdc82e6cd4f87a2a40c7be09935d7"
+checksum_source = "mise-versions"
+url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908773"
+
+[tools."github:yshavit/mdq"."platforms.linux-x64-musl"]
+checksum = "sha256:673ed676382f54a21e4381d845236c776b2b71ed8dc1cc3e92cf6d66a39edb07"
+checksum_source = "mise-versions"
+url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908775"
+
+[tools."github:yshavit/mdq"."platforms.macos-arm64"]
+checksum = "sha256:e5bcc6ec66c01b6cdda68e15dc8d4fcbc5d6c6d8cf417fb25b0d75d0a660360f"
+checksum_source = "mise-versions"
+url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908774"
+
+[tools."github:yshavit/mdq"."platforms.windows-x64"]
+checksum = "sha256:5df1bb8b31be594faea2ecea8195c981800acd5753203a25bed332c3dbdf3811"
+checksum_source = "mise-versions"
+url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-windows-x64.zip"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908776"
+
 [[tools.helm]]
 version = "4.3.0"
 backend = "aqua:helm/helm"
@@ -269,10 +297,6 @@ url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230462"
 checksum = "sha256:b8abb4b50e98d45300bd953a717a684f3555b158ee1238c9c938d72d2bea8cbe"
 url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.windows.x86_64.zip"
 url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230488"
-
-[[tools."ubi:yshavit/mdq"]]
-version = "0.10.0"
-backend = "ubi:yshavit/mdq"
 
 [[tools.yq]]
 version = "4.54.1"
