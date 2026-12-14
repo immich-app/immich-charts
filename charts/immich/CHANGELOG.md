@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.5](https://github.com/immich-app/immich-charts/compare/immich-0.13.4...immich-0.13.5) (2026-12-14)
+
+
+### Miscellaneous
+
+* **github-action:** update github-actions ([#414](https://github.com/immich-app/immich-charts/issues/414)) ([a11d713](https://github.com/immich-app/immich-charts/commit/a11d713a3aa5628f5714f5bdc626fa73da333418))
+* install mdq via mise github backend ([#425](https://github.com/immich-app/immich-charts/issues/425)) ([a3d67b0](https://github.com/immich-app/immich-charts/commit/a3d67b091061b5bd9fe904cb62c2a1235b631518))
+
 ## [0.13.4](https://github.com/immich-app/immich-charts/compare/immich-0.13.3...immich-0.13.4) (2026-10-07)
 
 
