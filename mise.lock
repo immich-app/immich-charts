@@ -260,43 +260,50 @@ url = "https://github.com/oras-project/oras/releases/download/v1.3.4/oras_1.3.4_
 url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/532778547"
 
 [[tools.tilt]]
-version = "0.37.8"
+version = "0.38.0"
 backend = "aqua:tilt-dev/tilt"
 
 [tools.tilt."platforms.linux-arm64"]
-checksum = "sha256:7a21281e830930be158202b7f8405ba62445613788b4d9708512ffe51f5cce90"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.arm64.tar.gz"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230460"
+checksum = "sha256:73d77eb5f1a3e7677006c2e624c0373585840d306c4c0f84d5d054c174306952"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm64.tar.gz"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135654"
 
 [tools.tilt."platforms.linux-arm64-musl"]
-checksum = "sha256:7a21281e830930be158202b7f8405ba62445613788b4d9708512ffe51f5cce90"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.arm64.tar.gz"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230460"
+checksum = "sha256:73d77eb5f1a3e7677006c2e624c0373585840d306c4c0f84d5d054c174306952"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm64.tar.gz"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135654"
 
 [tools.tilt."platforms.linux-x64"]
-checksum = "sha256:e39513f958705d30524d55f68b1d46fbef2b46a0da568efd00e6383dee6be44f"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.x86_64.tar.gz"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230514"
+checksum = "sha256:678bb3fbe9fe4ce6a62f67fd7c560cdc661b324a72e82cfd57e2e9b20ff03261"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.x86_64.tar.gz"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135756"
 
 [tools.tilt."platforms.linux-x64-musl"]
-checksum = "sha256:e39513f958705d30524d55f68b1d46fbef2b46a0da568efd00e6383dee6be44f"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.x86_64.tar.gz"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230514"
+checksum = "sha256:678bb3fbe9fe4ce6a62f67fd7c560cdc661b324a72e82cfd57e2e9b20ff03261"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.x86_64.tar.gz"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135756"
 
 [tools.tilt."platforms.macos-arm64"]
-checksum = "sha256:2d396b13c479f74deb19cb2161a3f0858f6e03f26f15f8d3b3be982d09ff4484"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.mac.arm64.tar.gz"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230463"
+checksum = "sha256:593af4077e82f6bebdce0a4ab2aef6b809f1c4103993b6b0bd561b013be6b7e3"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.arm64.tar.gz"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135657"
 
 [tools.tilt."platforms.macos-x64"]
-checksum = "sha256:0d03359e43f7faea07a6ed0e7423bb56176d1959462fa155329e9acabf90e6fa"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.mac.x86_64.tar.gz"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230462"
+checksum = "sha256:e27349c32b302988245bf3ab75682566cd1cd51eaa6b2dd507220040e30be1ca"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.x86_64.tar.gz"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135658"
 
 [tools.tilt."platforms.windows-x64"]
-checksum = "sha256:b8abb4b50e98d45300bd953a717a684f3555b158ee1238c9c938d72d2bea8cbe"
-url = "https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.windows.x86_64.zip"
-url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/602230488"
+checksum = "sha256:b69ff608818510f3a337a91ce96d0d111173e2257d954ca3b66e7ceea4a1e5da"
+checksum_source = "mise-versions"
+url = "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip"
+url_api = "https://api.github.com/repos/tilt-dev/tilt/releases/assets/835135726"
 
 [[tools.yq]]
 version = "4.54.1"
