@@ -1,5 +1,39 @@
 # Changelog
 
+## [0.14.0](https://github.com/immich-app/immich-charts/compare/immich-0.13.4...immich-0.14.0) (2026-12-19)
+
+
+### ⚠ BREAKING CHANGES
+
+* Immich v4.0.0 contains breaking changes, see https://immich.app/blog/v4-migration. The chart now sets IMMICH_CONFIG_MACHINE_LEARNING_URLS, which overrides machine learning URLs set in the admin UI.
+
+### Features
+
+* mount a cache volume on the server ([#433](https://github.com/immich-app/immich-charts/issues/433)) ([2f0523c](https://github.com/immich-app/immich-charts/commit/2f0523ce3f7dfa9b20ea3652117d53c129771b54))
+* update Immich to v4.0.0 ([#436](https://github.com/immich-app/immich-charts/issues/436)) ([3a7f3db](https://github.com/immich-app/immich-charts/commit/3a7f3dba0a84022667e14f59e5e3495966105cdc))
+
+
+### Bug Fixes
+
+* bundle the common values schema into the released chart ([#432](https://github.com/immich-app/immich-charts/issues/432)) ([4e7e2b9](https://github.com/immich-app/immich-charts/commit/4e7e2b9ca8224998343af98594e69b6ef4c05103))
+
+
+### Miscellaneous
+
+* **container:** update image docker.io/valkey/valkey (9.1.2 → 9.2.2) ([#419](https://github.com/immich-app/immich-charts/issues/419)) ([afdd3df](https://github.com/immich-app/immich-charts/commit/afdd3df05fe01f59123801a01efc1d49b8a45dd4))
+* fix CNPG webhook flake in Tilt tests ([#435](https://github.com/immich-app/immich-charts/issues/435)) ([95493ce](https://github.com/immich-app/immich-charts/commit/95493ce3cb01a2177595deb44902268b6d8fa4ba))
+* **github-action:** update action googleapis/release-please-action (v5.0.1 → v5.0.2) ([#429](https://github.com/immich-app/immich-charts/issues/429)) ([f8869ad](https://github.com/immich-app/immich-charts/commit/f8869adbbc2259124797f9ba4b5b46e1f173a751))
+* **github-action:** update github-actions ([#414](https://github.com/immich-app/immich-charts/issues/414)) ([a11d713](https://github.com/immich-app/immich-charts/commit/a11d713a3aa5628f5714f5bdc626fa73da333418))
+* **helm:** update chart common (5.2.1 → 5.4.0) ([#418](https://github.com/immich-app/immich-charts/issues/418)) ([55ee16f](https://github.com/immich-app/immich-charts/commit/55ee16f7cc4a42950a9eb857c0e1d5b14ae0cc30))
+* install mdq via mise github backend ([#425](https://github.com/immich-app/immich-charts/issues/425)) ([a3d67b0](https://github.com/immich-app/immich-charts/commit/a3d67b091061b5bd9fe904cb62c2a1235b631518))
+* **mise:** update tool cosign (3.1.3 → 3.1.6) ([#415](https://github.com/immich-app/immich-charts/issues/415)) ([1b6101a](https://github.com/immich-app/immich-charts/commit/1b6101a46e957bf6c0998f8b65850ded3581c29f))
+* **mise:** update tool helm (4.3.0 → 4.3.3) ([#416](https://github.com/immich-app/immich-charts/issues/416)) ([0020ec5](https://github.com/immich-app/immich-charts/commit/0020ec53d05caabed1e0f1c09059d204d6f65d43))
+* **mise:** update tool kubectl (1.37.1 → 1.37.4) ([#420](https://github.com/immich-app/immich-charts/issues/420)) ([78f4c41](https://github.com/immich-app/immich-charts/commit/78f4c415c3993db0a95194a17d07f4b14dcb77b2))
+* **mise:** update tool oras (1.3.4 → 1.4.0) ([#417](https://github.com/immich-app/immich-charts/issues/417)) ([4d5e12f](https://github.com/immich-app/immich-charts/commit/4d5e12f961b5836aa60a5d8903de2d134d9a2077))
+* **mise:** update tool tilt (0.37.8 → 0.38.0) ([#430](https://github.com/immich-app/immich-charts/issues/430)) ([5363e46](https://github.com/immich-app/immich-charts/commit/5363e46ee2bf811f885c7481a9b4fe43f6640508))
+* **mise:** update tool yq (4.54.1 → 4.55.1) ([#424](https://github.com/immich-app/immich-charts/issues/424)) ([3b8228c](https://github.com/immich-app/immich-charts/commit/3b8228ce31db434372f39f434233b1b6d1e09e2e))
+* use Postgres 19 and pgsty's vchord image for CloudNativePG ([#434](https://github.com/immich-app/immich-charts/issues/434)) ([c5bd60c](https://github.com/immich-app/immich-charts/commit/c5bd60ca11982a642fe0c38e694c803666b815f4))
+
 ## [0.13.4](https://github.com/immich-app/immich-charts/compare/immich-0.13.3...immich-0.13.4) (2026-10-07)
 
 
