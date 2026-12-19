@@ -35,7 +35,8 @@ immich:
       # You have to specify an existing PVC to use
       existingClaim:
   # configuration is immich-config.json converted to yaml. Ignored if existingConfiguration is set.
-  # ref: https://immich.app/docs/install/config-file/
+  # Settings set here are read-only in the web UI. They can also be set as IMMICH_CONFIG_* env vars.
+  # ref: https://docs.immich.app/install/config-file/
   #
   configuration: {}
     # trash:
