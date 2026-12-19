@@ -83,6 +83,15 @@ server:
           image:
             repository: ghcr.io/immich-app/immich-server
             pullPolicy: IfNotPresent
+  persistence:
+    cache:
+      enabled: true
+      type: emptyDir
+      # Optional: to keep cached data across restarts, replace `type: emptyDir` above with:
+      #   type: persistentVolumeClaim
+      #   size: 1Gi
+      #   accessMode: ReadWriteMany
+      #   # storageClass: your-class
   ingress:
     main:
       enabled: false
