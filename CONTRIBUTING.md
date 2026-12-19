@@ -30,3 +30,5 @@ The chart `version` should follow [semver](https://semver.org/).
 
 This project uses mise for dev-env dependencies and tasks. See https://mise.jdx.dev/getting-started.html for setup instructions.
 To test the chart locally, you can run a kind cluster with `mise run local:up`.
+
+Run `mise run chart:schema` before using `helm lint` or `helm template` directly (`local:up` does this for you). Don't commit the bundled `values.schema.json`; `git restore` it first.

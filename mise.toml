@@ -9,6 +9,7 @@ oras = "1.4.0"
 tilt = "0.38.0"
 "github:yshavit/mdq" = "0.10.0"
 yq = "4.55.1"
+jq = "1.8.2"
 
 [env]
 HELM_PLUGINS = { value = "{{ tools | get(key='asdf:dex4er/asdf-helm-diff') | get(key='path') }}", tools = true }
@@ -29,12 +30,12 @@ run = "ctlptl delete -f local/clusters.yaml"
 
 [tasks."local:up"]
 description = "Start the local development environment"
-depends = ["local:cluster:up", "local:helm:deps"]
+depends = ["local:cluster:up", "local:helm:deps", "chart:schema"]
 run = "tilt up --file local/Tiltfile"
 
 [tasks."local:ci"]
 description = "Run Tilt in CI mode for validation"
-depends = ["local:cluster:up", "local:helm:deps"]
+depends = ["local:cluster:up", "local:helm:deps", "chart:schema"]
 run = "tilt ci --file local/Tiltfile"
 
 [settings]
