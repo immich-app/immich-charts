@@ -11,3 +11,15 @@ kindV1Alpha4Cluster:
   name: immich-local
   featureGates:
     ImageVolume: true
+  # Call webhooks at endpoint IPs instead of through kube-proxy, which can lag behind pod
+  # readiness and make the first CNPG webhook call fail.
+  kubeadmConfigPatchesJSON6902:
+    - group: kubeadm.k8s.io
+      version: v1beta4
+      kind: ClusterConfiguration
+      patch: |
+        - op: add
+          path: /apiServer/extraArgs/-
+          value:
+            name: enable-aggregator-routing
+            value: "true"
