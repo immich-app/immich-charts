@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+#MISE description="Embed the bjw-s common schema into values.schema.json"
+#USAGE arg "[schema]" default="charts/immich/values.schema.json"
+# Helm >= 4.3.3 / 3.22.2 won't resolve remote $refs. Embedded documents keep their $id,
+# so the existing $ref resolves in-document instead.
+set -euo pipefail
+
+schema=$usage_schema
+docs=$(mktemp -d)
+trap 'rm -rf "$docs"' EXIT
+
+fetch() {
+  local ref file="$docs/${1//\//_}"
+  [ -e "$file" ] && return
+  curl -fsSL --retry 3 "$1" -o "$file"
+  for ref in $(jq -r '.. | ."$ref"? | strings | select(startswith("#") | not) | sub("#.*"; "")' "$file" | sort -u); do
+    fetch "${1%/*}/$ref"
+  done
+}
+
+fetch "$(jq -r '."$defs".common."$ref"' "$schema")"
+jq --slurpfile docs <(jq -s 'INDEX(."$id")' "$docs"/*.json) '."$defs".commonBundle."$defs" = $docs[0]' "$schema" > "$docs/out"
+mv "$docs/out" "$schema"

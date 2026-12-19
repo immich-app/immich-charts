@@ -22,6 +22,11 @@ jobs:
       - name: install chart dependencies
         run: helm dependency build charts/immich
 
+      - name: bundle values schema
+        run: |
+          mise run chart:schema
+          ! git diff --quiet charts/immich/values.schema.json
+
       - name: lint helm chart
         run: helm lint charts/immich --set immich.persistence.library.existingClaim=test-pvc --set valkey.enabled=true
 
@@ -34,6 +39,9 @@ jobs:
 
       - name: install main chart dependencies
         run: helm dependency build main/charts/immich
+
+      - name: bundle main values schema
+        run: mise run chart:schema main/charts/immich/values.schema.json
 
       - name: compute diff
         id: diff

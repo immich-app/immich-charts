@@ -48,6 +48,9 @@ jobs:
       - name: build chart dependencies
         run: helm dependency build charts/immich
 
+      - name: bundle values schema
+        run: mise run chart:schema
+
       - name: package chart
         run: helm package charts/immich --destination .
 
