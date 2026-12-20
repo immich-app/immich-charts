@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.1](https://github.com/immich-app/immich-charts/compare/immich-0.14.0...immich-0.14.1) (2026-12-20)
+
+
+### Miscellaneous
+
+* diff manifests against the PR's base instead of main ([#439](https://github.com/immich-app/immich-charts/issues/439)) ([65198d3](https://github.com/immich-app/immich-charts/commit/65198d337f8d3dd295b2b9adda79751a533789ee))
+
 ## [0.14.0](https://github.com/immich-app/immich-charts/compare/immich-0.13.4...immich-0.14.0) (2026-12-19)
 
 
