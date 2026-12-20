@@ -30,15 +30,15 @@ jobs:
       - name: lint helm chart
         run: helm lint charts/immich --set immich.persistence.library.existingClaim=test-pvc --set valkey.enabled=true
 
-      - name: checkout main
+      - name: checkout pr base
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-          ref: main
-          path: main
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
 
-      - name: install main chart dependencies
-        run: helm dependency build main/charts/immich
+      - name: install base chart dependencies
+        run: helm dependency build base/charts/immich
 
       - name: bundle main values schema
         run: mise run chart:schema main/charts/immich/values.schema.json
@@ -48,7 +48,7 @@ jobs:
         run: |
           {
             echo 'diff<<EOF'
-            helm diff local main/charts/immich charts/immich \
+            helm diff local base/charts/immich charts/immich \
               --release immich \
               --no-color \
               --set immich.persistence.library.existingClaim=test-pvc \
