@@ -267,49 +267,49 @@ checksum = "sha256:f167b827e2592ab050128d6d73c6d369fad6e6092b89c27ef1c48b923688a
 url = "https://dl.k8s.io/v1.37.4/bin/windows/amd64/kubectl.exe"
 
 [[tools.oras]]
-version = "1.4.0"
+version = "1.5.0"
 backend = "aqua:oras-project/oras"
 
 [tools.oras."platforms.linux-arm64"]
-checksum = "sha256:0791fc200831563e498638d30e8ee8aac20ad1da2610760120fe3f770e12a8a4"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440604"
+checksum = "sha256:26a0cc897d9237b828c997b767d096798cdb46184183e20765d623edaf3eba95"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398834"
 provenance = "github-attestations"
 
 [tools.oras."platforms.linux-arm64-musl"]
-checksum = "sha256:0791fc200831563e498638d30e8ee8aac20ad1da2610760120fe3f770e12a8a4"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440604"
+checksum = "sha256:26a0cc897d9237b828c997b767d096798cdb46184183e20765d623edaf3eba95"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398834"
 provenance = "github-attestations"
 
 [tools.oras."platforms.linux-x64"]
-checksum = "sha256:d8e1dce2fd8ce996f1d901845b688eb0cf505a6082897606f053825bb47935d1"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440697"
+checksum = "sha256:a3f9600ede822fa0eacc1160cb27243c1253f62cf2ddada7bebe203c551e6bb6"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398931"
 provenance = "github-attestations"
 
 [tools.oras."platforms.linux-x64-musl"]
-checksum = "sha256:d8e1dce2fd8ce996f1d901845b688eb0cf505a6082897606f053825bb47935d1"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440697"
+checksum = "sha256:a3f9600ede822fa0eacc1160cb27243c1253f62cf2ddada7bebe203c551e6bb6"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398931"
 provenance = "github-attestations"
 
 [tools.oras."platforms.macos-arm64"]
-checksum = "sha256:0a7f499bb28793a97bd0939de8654607e753ff6082fd72697a700868b9cdab53"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440609"
+checksum = "sha256:a863b01fcd45366c9eb203a4a3665675d23201ea50c86c180cfcd66c25d00360"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398810"
 provenance = "github-attestations"
 
 [tools.oras."platforms.macos-x64"]
-checksum = "sha256:17d5c1b435023fe86c3a36bfbf048ac352c61484350c5250ce31131f104a2802"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440601"
+checksum = "sha256:4a3b4f6840243bdcc0b7ec6680daf55fbfa5b925182255901fc5175d65fda2f2"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398929"
 provenance = "github-attestations"
 
 [tools.oras."platforms.windows-x64"]
-checksum = "sha256:c70d25e3463a161a5aeeddd9fe5ef882c811dde8115ab0883c0b87d3f0c50832"
-url = "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_windows_amd64.zip"
-url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/759440743"
+checksum = "sha256:251dd31946534b14b771f965ec96ebe6547e8e07d85a232754ce3ff9e966a643"
+url = "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_windows_amd64.zip"
+url_api = "https://api.github.com/repos/oras-project/oras/releases/assets/890398695"
 provenance = "github-attestations"
 
 [[tools.tilt]]
