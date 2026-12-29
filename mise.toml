@@ -1,5 +1,5 @@
 [tools]
-cosign = "3.1.6"
+cosign = "3.1.7"
 ctlptl = "0.9.6"
 helm = "4.3.3"
 "asdf:dex4er/asdf-helm-diff" = { version = "3.15.7", depends = ["helm"] }
