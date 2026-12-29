@@ -7,7 +7,7 @@ kind = "0.33.0"
 kubectl = "1.37.4"
 oras = "1.4.0"
 tilt = "0.38.0"
-"github:yshavit/mdq" = "0.10.0"
+"github:yshavit/mdq" = "v0.11.0"
 yq = "4.55.1"
 jq = "1.8.2"
 
