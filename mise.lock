@@ -90,32 +90,37 @@ url = "https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.
 url_api = "https://api.github.com/repos/tilt-dev/ctlptl/releases/assets/554108181"
 
 [[tools."github:yshavit/mdq"]]
-version = "0.10.0"
+version = "0.11.0"
 backend = "github:yshavit/mdq"
+unsupported_platforms = [
+    "linux-arm64",
+    "linux-arm64-musl",
+    "macos-x64",
+]
 
 [tools."github:yshavit/mdq"."platforms.linux-x64"]
-checksum = "sha256:de00a4dcbfb4cc2f59152b52ae774702343fdc82e6cd4f87a2a40c7be09935d7"
+checksum = "sha256:125649de012ee5ea0d99305b5f3f523d6350fea3908aeb6aa2191b27486f99d8"
 checksum_source = "mise-versions"
-url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908773"
+url = "https://github.com/yshavit/mdq/releases/download/v0.11.0/mdq-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/918657551"
 
 [tools."github:yshavit/mdq"."platforms.linux-x64-musl"]
-checksum = "sha256:673ed676382f54a21e4381d845236c776b2b71ed8dc1cc3e92cf6d66a39edb07"
+checksum = "sha256:7fc3e9f0c2bcb3588b41e63026d074f13c3d0aa912f813e677b98deb8e3878b8"
 checksum_source = "mise-versions"
-url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908775"
+url = "https://github.com/yshavit/mdq/releases/download/v0.11.0/mdq-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/918657550"
 
 [tools."github:yshavit/mdq"."platforms.macos-arm64"]
-checksum = "sha256:e5bcc6ec66c01b6cdda68e15dc8d4fcbc5d6c6d8cf417fb25b0d75d0a660360f"
+checksum = "sha256:c7fa4d8dbd46a363fa5e2964e187a50ca35c7197914ec6aa8b5656a0eeee702a"
 checksum_source = "mise-versions"
-url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908774"
+url = "https://github.com/yshavit/mdq/releases/download/v0.11.0/mdq-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/918657544"
 
 [tools."github:yshavit/mdq"."platforms.windows-x64"]
-checksum = "sha256:5df1bb8b31be594faea2ecea8195c981800acd5753203a25bed332c3dbdf3811"
+checksum = "sha256:437f7a9bf826d4d52afa448e7906c4e7a8d8c638ed5421b279abc0358858359f"
 checksum_source = "mise-versions"
-url = "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-windows-x64.zip"
-url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/378908776"
+url = "https://github.com/yshavit/mdq/releases/download/v0.11.0/mdq-windows-x64.zip"
+url_api = "https://api.github.com/repos/yshavit/mdq/releases/assets/918657549"
 
 [[tools.helm]]
 version = "4.3.3"
